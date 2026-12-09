@@ -144,8 +144,8 @@ Open the local URL printed in your terminal (commonly `http://127.0.0.1:5000/`).
 
 ## 👨‍💻 Developer
 
-**Yash Chaudhari**  
-Aspiring Data Scientist | Data Analyst | Machine Learning & NLP Enthusiast.
+**Darpan Dhande**  
+Aspiring Data Analyst | B.Tech in AI & Data Science | Python | SQL | Microsoft Excel | Tableau | Data Analytics.
 
 - **GitHub:** [darpandhande-ai](https://github.com/darpandhande-ai)
 - **LinkedIn:** [darpandhande](https://www.linkedin.com/in/darpan-dhande-9669bb256/)
